@@ -1,4 +1,5 @@
 using System;
+using Npgsql.Replication;
 namespace LibraryEf.Models
 {
     class Author
@@ -6,5 +7,7 @@ namespace LibraryEf.Models
         public int Id {get; set;}
         public string Name {get; set;} = "";
         public List <Book> Books{get; set;} = new();
+
+        
     }
 }
